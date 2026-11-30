@@ -1,8 +1,8 @@
-# Open internships posted in November 2026 (687)
+# Open internships posted in November 2026 (686)
 
-_Updated 2026-11-29 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
+_Updated 2026-11-30 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
-## 🇨🇦 Canada (66)
+## 🇨🇦 Canada (65)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -12,8 +12,8 @@ _Updated 2026-11-29 (UTC). Only roles posted this month are listed; the full his
 | 2026-11-27 🆕 | Bank of Montreal | [Agile Center of Excellence Co-op Intern - 4 Months](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) | Toronto, ON, Canada | Summer 2027 |
 | 2026-11-27 🆕 | CARFAX Canada | [Developer Co-op](https://carfaxcanada.bamboohr.com/careers/84/) | London, ON, Canada | Winter 2027 |
 | 2026-11-27 🆕 | Ciena | [Automation Engineer – Global Technical Support Intern](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) | Ottawa, ON, Canada | Winter 2027 |
-| 2026-11-26 🆕 | CAE | [Business Intelligence and Applied AI Intern - Sustainable Procurement](https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528) | Montreal, QC, Canada | Winter 2027 |
-| 2026-11-26 🆕 | TMX Group | [Data Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758) | Toronto, ON, Canada | Winter 2027 |
+| 2026-11-26 | CAE | [Business Intelligence and Applied AI Intern - Sustainable Procurement](https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528) | Montreal, QC, Canada | Winter 2027 |
+| 2026-11-26 | TMX Group | [Data Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758) | Toronto, ON, Canada | Winter 2027 |
 | 2026-11-25 | Tecsys | [Developer Intern](https://apply.workable.com/tecsys/j/B6D2B7128A/apply) | Montreal, QC, Canada |  |
 | 2026-11-25 | NVIDIA | [Software Engineer Intern - Simulation Technology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) | Canada; Santa Clara, CA; United States | Summer 2027 |
 | 2026-11-25 | NVIDIA | [Developer Technology Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178) | Canada; Santa Clara, CA; United States | Summer 2027 |
@@ -30,7 +30,6 @@ _Updated 2026-11-29 (UTC). Only roles posted this month are listed; the full his
 | 2026-11-20 | Honeywell Aerospace | [Artificial Intelligence Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) | Kanata, Ottawa, ON, Canada |  |
 | 2026-11-20 | Flare | [Software Developer Intern](https://flare.bamboohr.com/careers/29/) | Montreal, QC, Canada | Winter 2027 |
 | 2026-11-20 | Huawei | [Researcher Intern - Mathematical Foundations of Differentiable World Models](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) | Ottawa, ON, Canada |  |
-| 2026-11-20 | MDA Space | [Engineering Student Intern - Python Test Data Processing](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0) | Sainte-Anne-de-Bellevue, QC, Canada | Winter 2027 |
 | 2026-11-20 | Meridian Credit Union | [Data and Artificial Intelligence Student Intern](https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1) | Etobicoke, ON, Canada; St. Catharines, ON, Canada |  |
 | 2026-11-20 | John Deere | [Data Analytics Student Intern - Data and Analytics](https://johndeere.eightfold.ai/careers/job/137484575742) | Des Moines, IA; Waterloo, IA; Moline, IL |  |
 | 2026-11-20 | Pason Systems | [Software Developer Intern - Datahub](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) | Calgary, AB, Canada | Summer 2027 |
@@ -114,12 +113,12 @@ _Updated 2026-11-29 (UTC). Only roles posted this month are listed; the full his
 | 2026-11-27 🆕 | Apple | [Software Engineer Interview Intern - Apple Services](https://jobs.apple.com/en-us/details/200696753) | London, UK |  |
 | 2026-11-27 🆕 | Baker Hughes | [Modelling and Data Analytics Intern](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444) | Farnborough, UK | Summer 2027 |
 | 2026-11-27 🆕 | Baker Hughes | [Software Developer Intern](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441) | Cramlington, UK | Summer 2027 |
-| 2026-11-26 🆕 | Anglian Water | [Data Engineer Apprentice](https://awg.wd3.myworkdayjobs.com/broadbean_external/job/Huntingdon/Data-Engineer-Apprentice_R41298) | Lincoln, UK; Huntingdon, UK | Fall 2027 |
-| 2026-11-26 🆕 | Anglian Water | [Data Engineer Apprentice](https://awg.wd3.myworkdayjobs.com/en-US/AW/job/Huntingdon/Data-Engineer-Apprentice_R41298-1) | Lincoln, UK; Huntingdon, UK | Fall 2027 |
-| 2026-11-26 🆕 | Verisk | [Integration Analyst Intern](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213) | London, UK | Summer 2027 |
-| 2026-11-26 🆕 | Atoms | [Software Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) | Seattle, WA; SF; LA; NYC; Mountain View, CA | Summer 2027 |
-| 2026-11-26 🆕 | PQShield | [Software Engineer Intern](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford, UK | Summer 2027 |
-| 2026-11-26 🆕 | Hewlett Packard Enterprise | [Enterprise Architect Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Enterprise-Architect-Intern_1216773) | Winnersh, UK | Summer 2027 |
+| 2026-11-26 | Anglian Water | [Data Engineer Apprentice](https://awg.wd3.myworkdayjobs.com/broadbean_external/job/Huntingdon/Data-Engineer-Apprentice_R41298) | Lincoln, UK; Huntingdon, UK | Fall 2027 |
+| 2026-11-26 | Anglian Water | [Data Engineer Apprentice](https://awg.wd3.myworkdayjobs.com/en-US/AW/job/Huntingdon/Data-Engineer-Apprentice_R41298-1) | Lincoln, UK; Huntingdon, UK | Fall 2027 |
+| 2026-11-26 | Verisk | [Integration Analyst Intern](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4213) | London, UK | Summer 2027 |
+| 2026-11-26 | Atoms | [Software Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) | Seattle, WA; SF; LA; NYC; Mountain View, CA | Summer 2027 |
+| 2026-11-26 | PQShield | [Software Engineer Intern](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Oxford, UK | Summer 2027 |
+| 2026-11-26 | Hewlett Packard Enterprise | [Enterprise Architect Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Enterprise-Architect-Intern_1216773) | Winnersh, UK | Summer 2027 |
 | 2026-11-25 | Noblis | [AI/ML Research Intern](https://careers.noblis.org/jobs/28841?icims=1&lang=en-us) | United States | Spring 2027 |
 | 2026-11-25 | Harvard Companies | [AI Engineer Intern](https://hmi-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false) | Miami, FL |  |
 | 2026-11-25 | Harvard Companies | [AI Engineering Intern](https://corporate-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false) | Miami, FL |  |
