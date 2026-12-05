@@ -1,4 +1,4 @@
-# Open internships posted in December 2026 (191)
+# Open internships posted in December 2026 (190)
 
 _Updated 2026-12-05 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
@@ -38,7 +38,7 @@ _Updated 2026-12-05 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-03 🆕 | Environmental Defense Fund | [Flood Resilience Intern](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) | New Orleans, LA; Remote in USA | Summer 2027 |
 | 2026-12-02 🆕 | Twin Labs | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Remote in Finland; Remote in Poland; Remote in Portugal; Rem |  |
 
-## 🇺🇸 US on-site (165)
+## 🇺🇸 US on-site (164)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -137,7 +137,6 @@ _Updated 2026-12-05 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-02 🆕 | Texas Capital Bank | [Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) | Richardson, TX | Summer 2027 |
 | 2026-12-02 🆕 | Raymond James Financial | [Enterprise Data Office Summer Associate Intern](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980) | Pittsburgh, PA | Summer 2027 |
 | 2026-12-02 🆕 | Tesla | [CAE Engineer Intern - Drive Systems](https://www.tesla.com/careers/search/job/291767) | Palo Alto, CA | Summer 2027 |
-| 2026-12-02 🆕 | Raymond James Financial | [Technology Summer Associate Intern](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984) | Pittsburgh, PA | Summer 2027 |
 | 2026-12-02 🆕 | W.R. Berkley | [Data Science Intern](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) | Chesterfield, MO |  |
 | 2026-12-02 🆕 | Boston Properties | [IT Data Services Co-op](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26192) | Boston, MA |  |
 | 2026-12-02 🆕 | Langan Engineering & Environmental Services | [GIS Intern Co-op - GIS](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) | Philadelphia, PA | Summer 2027 |
