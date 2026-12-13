@@ -1,6 +1,6 @@
 # Open internships posted in December 2026 (367)
 
-_Updated 2026-12-12 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
+_Updated 2026-12-13 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
 ## 🇨🇦 Canada (53)
 
@@ -35,9 +35,9 @@ _Updated 2026-12-12 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-10 🆕 | Elk Valley Resources | [Business Administration Co-op - Maintenance Excellence](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) | Sparwood, BC, Canada | Summer 2027 |
 | 2026-12-10 🆕 | Rockwell Automation | [Robotics Integration & Development Co-op](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1) | Waterloo, ON, Canada | Spring 2027 |
 | 2026-12-10 🆕 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Vancouver, BC, Canada | Summer 2027 |
-| 2026-12-09 🆕 | Amazon | [Robotics Software Development Engineer Intern](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | Toronto, ON, Canada |  |
-| 2026-12-09 🆕 | Royal Bank of Canada | [Data Analyst Intern - Personal Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) | Toronto, ON, Canada | Summer 2027 |
-| 2026-12-09 🆕 | World Mechanics | [Fellow](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | Montreal, QC, Canada; Berkeley, CA |  |
+| 2026-12-09 | Amazon | [Robotics Software Development Engineer Intern](https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern) | Toronto, ON, Canada |  |
+| 2026-12-09 | Royal Bank of Canada | [Data Analyst Intern - Personal Banking](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713) | Toronto, ON, Canada | Summer 2027 |
+| 2026-12-09 | World Mechanics | [Fellow](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | Montreal, QC, Canada; Berkeley, CA |  |
 | 2026-12-07 | Huawei | [Researcher Intern - Embodied AI](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) | Montreal, QC, Canada |  |
 | 2026-12-07 | Cboe | [Data Analyst Co-op Intern - Equities Execution Consulting](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895) | Toronto, ON, Canada | Winter 2027 |
 | 2026-12-07 | Proofpoint | [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Toronto, ON, Canada; Pittsburgh, PA; Draper, UT | Summer 2027 |
@@ -68,7 +68,7 @@ _Updated 2026-12-12 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-11 🆕 | BNSF Railway | [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) | Remote in USA; Fort Worth, TX | Summer 2027 |
 | 2026-12-11 🆕 | Rescale | [Software Engineer Intern - Agent Platform](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f/application?embed=true) | Remote in USA |  |
 | 2026-12-11 🆕 | Motorola Solutions | [Software Engineer Cybersecurity Services Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1) | Salt Lake City, UT; Remote in USA; Chicago, IL; Ashburn, VA; | Summer 2027 |
-| 2026-12-09 🆕 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | Remote in USA; Charlotte, NC | Summer 2027 |
+| 2026-12-09 | EPRI | [Energy Supply Student Internship: Data Analytics and Data Science Intern](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | Remote in USA; Charlotte, NC | Summer 2027 |
 | 2026-12-08 | Amgen | [R&D Business Insights & Performance Intern](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375) | Remote in USA | Summer 2027 |
 | 2026-12-07 | Bristol Myers Squibb | [Agentic AI & Enterprise Workflow Automation Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336) | Remote in USA; Princeton, NJ |  |
 | 2026-12-07 | Pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | Remote in USA | Summer 2027 |
@@ -83,6 +83,7 @@ _Updated 2026-12-12 (UTC). Only roles posted this month are listed; the full his
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
+| 2026-12-12 🆕 | Terranova | [Controls/Robotics Intern](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) | Berkeley, CA | Summer 2027 |
 | 2026-12-11 🆕 | TikTok | [Machine Learning Engineer Project Intern - Global Monetization Product and Technology](https://lifeattiktok.com/search/7716921021072296245) | San Jose, CA | Summer 2027 |
 | 2026-12-11 🆕 | Atlas Copco Group | [Applications Engineer Intern - AI](https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors) | Houston, TX |  |
 | 2026-12-11 🆕 | Bose | [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) | Framingham, MA | Summer 2027 |
@@ -159,41 +160,41 @@ _Updated 2026-12-12 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-10 🆕 | Hewlett Packard Enterprise | [Cloud Developer Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074) | Sunnyvale, CA |  |
 | 2026-12-10 🆕 | Adobe | [Design Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) | SF; San Jose, CA | Summer 2027 |
 | 2026-12-10 🆕 | Universal Health Services | [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) | King of Prussia, PA | Summer 2027 |
-| 2026-12-09 🆕 | Systems Planning and Analysis | [Full Stack AI Developer Intern](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) | Alexandria, VA |  |
-| 2026-12-09 🆕 | Magna | [AI & Business Process Improvement Intern](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) | Highland Park, MI |  |
-| 2026-12-09 🆕 | Goaly | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) | Palo Alto, CA | Summer 2027 |
-| 2026-12-09 🆕 | Motorola Solutions | [Edge AI Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) | Plantation, FL | Summer 2027 |
-| 2026-12-09 🆕 | Bose | [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | Framingham, MA | Summer 2027 |
-| 2026-12-09 🆕 | Redapt | [Artificial Intelligence Intern - AI](https://job-boards.greenhouse.io/redapt/jobs/5507059008) | Las Vegas, NV | Summer 2027 |
-| 2026-12-09 🆕 | Forward Networks | [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | Santa Clara, CA | Summer 2027 |
-| 2026-12-09 🆕 | AstraZeneca | [Research Assistant Intern - AI Drug Discovery in Preclinical Hematology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) | Cambridge, MA | Summer 2027 |
-| 2026-12-09 🆕 | Emerson Electric | [Cloud Software Engineer Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) | Austin, TX |  |
-| 2026-12-09 🆕 | Javelin Global Commodities | [Software Engineering Intern](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply) | London, UK | Summer 2027 |
-| 2026-12-09 🆕 | OCLC | [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) | Dublin, OH | Summer 2027 |
-| 2026-12-09 🆕 | Persona AI | [Data Collection Engineer Intern](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true) | Houston, TX | Spring 2027, Summer 2027, Fall 2027 |
-| 2026-12-09 🆕 | Persona AI | [Reinforcement Learning Engineer Intern](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true) | Houston, TX; Pensacola, FL | Spring 2027, Summer 2027, Fall 2027 |
-| 2026-12-09 🆕 | Persona AI | [Perception Engineer Intern](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) | Houston, TX; Pensacola, FL | Spring 2027, Summer 2027, Fall 2027 |
-| 2026-12-09 🆕 | Sanofi | [Operational Excellence Digital Analytics Co-op](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) | Framingham, MA | Summer 2027 |
-| 2026-12-09 🆕 | Lowes Foods Grocery Stores | [Data Analytics Intern - Merchandising - Trend Development](https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false) | Winston-Salem, NC |  |
-| 2026-12-09 🆕 | Lowes Foods Grocery Stores | [Data Analytics & Analytics Intern](https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false) | Winston-Salem, NC |  |
-| 2026-12-09 🆕 | Westinghouse Electric Company | [Summer Intern - Reporting & Analytics](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) | Cranberry Township, PA | Summer 2027 |
-| 2026-12-09 🆕 | Baxter International | [Digital Applications SW-Systems Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) | Raleigh, NC | Summer 2027 |
-| 2026-12-09 🆕 | Roche | [RDS Sequencing Network Intern - Sequencing Software Chapter](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) | Santa Clara, CA | Summer 2027 |
-| 2026-12-09 🆕 | International | [Engineer Intern](https://careers.international.com/jobs/62132?icims=1&lang=en-us) | Lisle, IL |  |
-| 2026-12-09 🆕 | Post Holdings | [Applied Analytics Intern](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) | St. Louis, MO | Summer 2027 |
-| 2026-12-09 🆕 | Stifel | [Data Analyst Intern](https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false) | St. Louis, MO | Summer 2027 |
-| 2026-12-09 🆕 | Callaway Golf | [Business Data Reporting and Analytics Intern](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) | Carlsbad, CA | Summer 2027 |
-| 2026-12-09 🆕 | Motorola Solutions | [Audio Software Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Plantation, FL | Summer 2027 |
-| 2026-12-09 🆕 | Stifel | [Data Analyst Intern - Summer 2027](https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us) | St. Louis, MO | Summer 2027 |
-| 2026-12-09 🆕 | TikTok | [Data Analyst Intern](https://lifeattiktok.com/search/7714527106076543285) | London, UK | Winter 2027 |
-| 2026-12-09 🆕 | TikTok | [Data Analyst Intern](https://lifeattiktok.com/search/7717337783493085493) | London, UK | Winter 2027 |
-| 2026-12-09 🆕 | TikTok | [Data Analyst Intern](https://lifeattiktok.com/search/7717336838855198981) | London, UK | Winter 2027 |
-| 2026-12-09 🆕 | Caterpillar | [Corporate Intern - Autonomy & Intelligent Systems Engineering](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) | SF; Irving, TX; Tucson, AZ; Illinois | Summer 2027 |
-| 2026-12-09 🆕 | Emerson Collective | [Data Intern](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) | Chicago, IL | Summer 2027 |
-| 2026-12-09 🆕 | Forward Networks | [Software Engineer Intern - Java - Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | Santa Clara, CA | Summer 2027 |
-| 2026-12-09 🆕 | Forward Networks | [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) | Santa Clara, CA | Summer 2027 |
-| 2026-12-09 🆕 | Waymo | [Software Engineer Intern - Multiple Teams](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, CA | Summer 2027 |
-| 2026-12-09 🆕 | Smartsheet | [Software Engineer Intern - Agent Engineering](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) | Bellevue, WA | Summer 2027 |
+| 2026-12-09 | Systems Planning and Analysis | [Full Stack AI Developer Intern](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) | Alexandria, VA |  |
+| 2026-12-09 | Magna | [AI & Business Process Improvement Intern](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) | Highland Park, MI |  |
+| 2026-12-09 | Goaly | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) | Palo Alto, CA | Summer 2027 |
+| 2026-12-09 | Motorola Solutions | [Edge AI Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) | Plantation, FL | Summer 2027 |
+| 2026-12-09 | Bose | [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | Framingham, MA | Summer 2027 |
+| 2026-12-09 | Redapt | [Artificial Intelligence Intern - AI](https://job-boards.greenhouse.io/redapt/jobs/5507059008) | Las Vegas, NV | Summer 2027 |
+| 2026-12-09 | Forward Networks | [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | Santa Clara, CA | Summer 2027 |
+| 2026-12-09 | AstraZeneca | [Research Assistant Intern - AI Drug Discovery in Preclinical Hematology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) | Cambridge, MA | Summer 2027 |
+| 2026-12-09 | Emerson Electric | [Cloud Software Engineer Intern](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) | Austin, TX |  |
+| 2026-12-09 | Javelin Global Commodities | [Software Engineering Intern](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply) | London, UK | Summer 2027 |
+| 2026-12-09 | OCLC | [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) | Dublin, OH | Summer 2027 |
+| 2026-12-09 | Persona AI | [Data Collection Engineer Intern](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true) | Houston, TX | Spring 2027, Summer 2027, Fall 2027 |
+| 2026-12-09 | Persona AI | [Reinforcement Learning Engineer Intern](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true) | Houston, TX; Pensacola, FL | Spring 2027, Summer 2027, Fall 2027 |
+| 2026-12-09 | Persona AI | [Perception Engineer Intern](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) | Houston, TX; Pensacola, FL | Spring 2027, Summer 2027, Fall 2027 |
+| 2026-12-09 | Sanofi | [Operational Excellence Digital Analytics Co-op](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) | Framingham, MA | Summer 2027 |
+| 2026-12-09 | Lowes Foods Grocery Stores | [Data Analytics Intern - Merchandising - Trend Development](https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false) | Winston-Salem, NC |  |
+| 2026-12-09 | Lowes Foods Grocery Stores | [Data Analytics & Analytics Intern](https://careers-lowesfoods.icims.com/jobs/144326/job?mobile=true&needsRedirect=false) | Winston-Salem, NC |  |
+| 2026-12-09 | Westinghouse Electric Company | [Summer Intern - Reporting & Analytics](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) | Cranberry Township, PA | Summer 2027 |
+| 2026-12-09 | Baxter International | [Digital Applications SW-Systems Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) | Raleigh, NC | Summer 2027 |
+| 2026-12-09 | Roche | [RDS Sequencing Network Intern - Sequencing Software Chapter](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) | Santa Clara, CA | Summer 2027 |
+| 2026-12-09 | International | [Engineer Intern](https://careers.international.com/jobs/62132?icims=1&lang=en-us) | Lisle, IL |  |
+| 2026-12-09 | Post Holdings | [Applied Analytics Intern](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) | St. Louis, MO | Summer 2027 |
+| 2026-12-09 | Stifel | [Data Analyst Intern](https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false) | St. Louis, MO | Summer 2027 |
+| 2026-12-09 | Callaway Golf | [Business Data Reporting and Analytics Intern](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) | Carlsbad, CA | Summer 2027 |
+| 2026-12-09 | Motorola Solutions | [Audio Software Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Plantation, FL | Summer 2027 |
+| 2026-12-09 | Stifel | [Data Analyst Intern - Summer 2027](https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us) | St. Louis, MO | Summer 2027 |
+| 2026-12-09 | TikTok | [Data Analyst Intern](https://lifeattiktok.com/search/7714527106076543285) | London, UK | Winter 2027 |
+| 2026-12-09 | TikTok | [Data Analyst Intern](https://lifeattiktok.com/search/7717337783493085493) | London, UK | Winter 2027 |
+| 2026-12-09 | TikTok | [Data Analyst Intern](https://lifeattiktok.com/search/7717336838855198981) | London, UK | Winter 2027 |
+| 2026-12-09 | Caterpillar | [Corporate Intern - Autonomy & Intelligent Systems Engineering](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) | SF; Irving, TX; Tucson, AZ; Illinois | Summer 2027 |
+| 2026-12-09 | Emerson Collective | [Data Intern](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) | Chicago, IL | Summer 2027 |
+| 2026-12-09 | Forward Networks | [Software Engineer Intern - Java - Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | Santa Clara, CA | Summer 2027 |
+| 2026-12-09 | Forward Networks | [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) | Santa Clara, CA | Summer 2027 |
+| 2026-12-09 | Waymo | [Software Engineer Intern - Multiple Teams](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, CA | Summer 2027 |
+| 2026-12-09 | Smartsheet | [Software Engineer Intern - Agent Engineering](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) | Bellevue, WA | Summer 2027 |
 | 2026-12-08 | Samsung | [Generative AI Software Engineer Intern](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) | San Jose, CA |  |
 | 2026-12-08 | Innovative Defense Technologies | [AI Software Engineer Intern](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) | Mt Laurel Township, NJ; Arlington County, Arlington, VA |  |
 | 2026-12-08 | Innovative Defense Technologies | [AI Software Engineer Intern](https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq) | Mt Laurel Township, NJ; Arlington County, Arlington, VA |  |
@@ -322,7 +323,6 @@ _Updated 2026-12-12 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-02 | Red Bull | [Data Analytics & CRM Intern](https://jobs.smartrecruiters.com/RedBull/744000164823832) | Harrison, NJ | Spring 2027 |
 | 2026-12-02 | RaceTrac | [Operation Data and Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) | Atlanta, GA | Summer 2027 |
 | 2026-12-02 | M&T Bank | [Technology Intern](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) | Buffalo, NY | Summer 2027 |
-| 2026-12-02 | Moog | [Computer Science Intern - Data Analytics](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) | Buffalo, NY | Spring 2027 |
 | 2026-12-02 | Synopsys | [R&D Intern - Hav](https://synopsys.avature.net/careers/JobDetail/19943) | Sunnyvale, CA | Summer 2027 |
 | 2026-12-02 | Veradigm | [Client Success Analytics Intern](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Raleigh, NC | Spring 2027 |
 | 2026-12-02 | Texas Capital Bank | [Technology Intern](https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1) | Richardson, TX | Summer 2027 |
