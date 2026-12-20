@@ -1,11 +1,12 @@
-# Open internships posted in December 2026 (624)
+# Open internships posted in December 2026 (625)
 
 _Updated 2026-12-20 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
-## 🇨🇦 Canada (112)
+## 🇨🇦 Canada (113)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
+| 2026-12-20 🆕 | iA Financial Group | [Investment Data Management and Governance Analyst Student Intern](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | Montreal, QC, Canada; Québec City, QC, Canada |  |
 | 2026-12-18 🆕 | Royal Bank of Canada | [Wealth Management Summer Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Richmond Hill, ON, Canada | Summer 2027 |
 | 2026-12-18 🆕 | Eaton | [Software Engineering Intern - Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687240420337) | Burlington, ON, Canada | Summer 2027 |
 | 2026-12-18 🆕 | Mirego | [Software Developer Intern](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) | Montreal, QC, Canada; Québec City, QC, Canada | Summer 2027 |
