@@ -1,8 +1,8 @@
-# Open internships posted in December 2026 (624)
+# Open internships posted in December 2026 (623)
 
 _Updated 2026-12-20 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
-## 🇨🇦 Canada (112)
+## 🇨🇦 Canada (111)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -85,7 +85,6 @@ _Updated 2026-12-20 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-11 | Alayacare | [Fullstack Developer Intern](https://alayacare.com/open-positions?gh_jid=8982651002) | Montreal, QC, Canada | Summer 2027 |
 | 2026-12-11 | Huawei | [Engineer Intern - Inference Runtime](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) | Waterloo, ON, Canada |  |
 | 2026-12-11 | Huawei | [Engineer Intern - GPU Performance](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) | Waterloo, ON, Canada |  |
-| 2026-12-11 | University of Ottawa | [Assistant Intern - Au développement d'outils pédagogiques interactifs et d'IA](https://uottawa.wd3.myworkdayjobs.com/uOttawa_External_Career_Site/job/Ottawa-ON/Assistant-e--au-dveloppement-d-outils-pdagogiques-interactifs-et-d-IA_JR41657) | Ottawa, ON, Canada |  |
 | 2026-12-10 | DFX5 | [AI Engineer Intern](https://dfx5hq.bamboohr.com/careers/67/) | Toronto, ON, Canada |  |
 | 2026-12-10 | Mackenzie Investments | [Data Engineer Intern - Pod Data Enablement](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) | Toronto, ON, Canada | Summer 2027 |
 | 2026-12-10 | Proofpoint | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) | Toronto, ON, Canada | Summer 2027 |
