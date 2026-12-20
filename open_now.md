@@ -1,4 +1,4 @@
-# Open internships posted in December 2026 (625)
+# Open internships posted in December 2026 (624)
 
 _Updated 2026-12-20 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
@@ -143,7 +143,7 @@ _Updated 2026-12-20 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-02 | Twin Labs | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Remote in Finland; Remote in Poland; Remote in Portugal; Rem |  |
 | 2026-12-01 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502) | Remote in USA | Summer 2027 |
 
-## 🇺🇸 US on-site (494)
+## 🇺🇸 US on-site (493)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -515,7 +515,6 @@ _Updated 2026-12-20 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-07 | AbbVie | [RDQA External Partner Oversight Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) | North Chicago, IL | Summer 2027 |
 | 2026-12-07 | GM Financial | [Robotic Process Automation Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261394) | Irving, TX | Summer 2027 |
 | 2026-12-07 | RAVE Aerospace | [Software Engineering Intern](https://apply.workable.com/raveaerospace/j/0BCE5B00A6/apply) | Brea, CA |  |
-| 2026-12-07 | PNC Financial Services | [Data, Modeling, and Analytics Intern - Modeling](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) | Tysons, VA; Pittsburgh, PA; East Brunswick, NJ | Summer 2027 |
 | 2026-12-07 | Parspec | [Application Engineer Intern](https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true) | San Mateo, CA | Summer 2027 |
 | 2026-12-07 | Trace3 | [Software Engineer Intern](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) | Colorado Springs, CO |  |
 | 2026-12-07 | Nebo | [Full Stack Engineer Intern](https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern) | Atlanta, GA |  |
