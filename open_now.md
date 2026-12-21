@@ -1,8 +1,8 @@
-# Open internships posted in December 2026 (625)
+# Open internships posted in December 2026 (623)
 
 _Updated 2026-12-21 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
-## 🇨🇦 Canada (113)
+## 🇨🇦 Canada (111)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -40,7 +40,6 @@ _Updated 2026-12-21 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-14 | Royal Bank of Canada | [Machine Learning Software Engineer Co-op](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2) | Toronto, ON, Canada; Vancouver, BC, Canada | Summer 2027 |
 | 2026-12-14 | Royal Bank of Canada | [AI Engineer Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | Toronto, ON, Canada | Summer 2027 |
 | 2026-12-14 | Rockwell Automation | [Robotics Research Co-op - Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | Waterloo, ON, Canada | Summer 2027 |
-| 2026-12-14 | Rockwell Automation | [Robotics Research Co-op - Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) | Waterloo, ON, Canada | Summer 2027 |
 | 2026-12-14 | Royal Bank of Canada | [Developer Co-op - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1) | Toronto, ON, Canada | Summer 2027 |
 | 2026-12-14 | Royal Bank of Canada | [Capital Markets Co-op - QTS - Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035) | Toronto, ON, Canada | Summer 2027 |
 | 2026-12-14 | Royal Bank of Canada | [Wealth Management Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1) | Toronto, ON, Canada; Vancouver, BC, Canada | Summer 2027 |
@@ -94,7 +93,6 @@ _Updated 2026-12-21 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-10 | Royal Bank of Canada | [Wealth Management Technology/Developer Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752) | Toronto, ON, Canada; Vancouver, BC, Canada | Summer 2027 |
 | 2026-12-10 | Mackenzie Investments | [Summer Intern - Multiple Teams](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) | Winnipeg, MB, Canada; Toronto, ON, Canada | Summer 2027 |
 | 2026-12-10 | Mackenzie Investments | [Data Science Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false) | Toronto, ON, Canada | Summer 2027 |
-| 2026-12-10 | Royal Bank of Canada | [Wealth Management Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759) | Toronto, ON, Canada; Vancouver, BC, Canada | Summer 2027 |
 | 2026-12-10 | Standard Aero | [Data Analyst Intern](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | Winnipeg, MB, Canada | Summer 2027 |
 | 2026-12-10 | Elk Valley Resources | [Business Administration Co-op - Maintenance Excellence](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) | Sparwood, BC, Canada | Summer 2027 |
 | 2026-12-10 | Asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Vancouver, BC, Canada | Summer 2027 |
