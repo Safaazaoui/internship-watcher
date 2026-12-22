@@ -1,4 +1,4 @@
-# Open internships posted in December 2026 (651)
+# Open internships posted in December 2026 (649)
 
 _Updated 2026-12-22 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
@@ -143,7 +143,7 @@ _Updated 2026-12-22 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-02 | Twin Labs | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Remote in Finland; Remote in Poland; Remote in Portugal; Rem |  |
 | 2026-12-01 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502) | Remote in USA | Summer 2027 |
 
-## 🇺🇸 US on-site (520)
+## 🇺🇸 US on-site (518)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -384,7 +384,6 @@ _Updated 2026-12-22 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-14 | Tesla | [Software Engineer Intern](https://www.tesla.com/careers/search/job/291816) | London, UK | Winter 2027 |
 | 2026-12-14 | Frazer-Nash Consultancy | [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) | Leatherhead, UK | Summer 2027 |
 | 2026-12-14 | Freddie Mac | [Software Engineering and Data Intern](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | McLean, VA | Summer 2027 |
-| 2026-12-14 | Baxter International | [R&D Software Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | Raleigh, NC |  |
 | 2026-12-14 | Global Partners | [Data Science Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) | Newton, MA | Summer 2027 |
 | 2026-12-14 | Constellation Brands | [Engineering Intern](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) | San Antonio, TX |  |
 | 2026-12-14 | NetJets | [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) | Columbus, OH | Summer 2027 |
@@ -400,7 +399,6 @@ _Updated 2026-12-22 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-14 | CoServ | [Software Engineer Intern](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) | Corinth, TX | Summer 2027 |
 | 2026-12-14 | Costco | [Costco Digital Services Intern - Payment Services](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) | Issaquah, WA | Summer 2027 |
 | 2026-12-14 | Baxter International | [Commercial Analytics Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Deerfield, IL |  |
-| 2026-12-14 | Baxter International | [Software Systems Engineer Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) | Raleigh, NC |  |
 | 2026-12-14 | Bombardier | [Software Engineer Intern](https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors) | Wichita, KS |  |
 | 2026-12-14 | Bombardier | [Strategy & Data Analyst Intern](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) | Wichita, KS |  |
 | 2026-12-14 | Bloom Energy | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | San Jose, CA | Spring 2027, Summer 2027, Fall 2027, Winter 2028, Spring 2028, Summer 2028 |
