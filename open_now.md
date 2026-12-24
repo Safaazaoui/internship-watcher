@@ -1,4 +1,4 @@
-# Open internships posted in December 2026 (685)
+# Open internships posted in December 2026 (691)
 
 _Updated 2026-12-24 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
@@ -130,14 +130,13 @@ _Updated 2026-12-24 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-01 | NVIDIA | [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | Toronto, ON, Canada; Canada; Remote in Canada | Summer 2027 |
 | 2026-12-01 | Bruce Power | [Data Analytics Development Student Intern](https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343) | Ontario, Canada |  |
 
-## 🇺🇸 US remote (20)
+## 🇺🇸 US remote (19)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
 | 2026-12-23 🆕 | Penta Group | [Media Intelligence Intern](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) | Remote in USA |  |
 | 2026-12-22 🆕 | Seagate Technology | [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) | Bloomington, MN; Fremont, CA; Shakopee, MN; Remote in USA; L | Summer 2027 |
 | 2026-12-21 🆕 | Insulet | [Product Analytics Intern](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171) | Texas; Florida; Remote in UK; Remote in Mexico; Lisbon, Port | Summer 2027 |
-| 2026-12-18 | Prosper Global | [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) | Remote in USA | Winter 2027 |
 | 2026-12-18 | Biogen | [Real World Data Analytics Intern](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) | Remote in USA | Summer 2027 |
 | 2026-12-16 | CareSource | [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) | Remote in USA | Summer 2027 |
 | 2026-12-15 | Angi | [AI Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) | Remote in USA | Winter 2027 |
@@ -155,12 +154,19 @@ _Updated 2026-12-24 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-02 | Twin Labs | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Remote in Finland; Remote in Poland; Remote in Portugal; Rem |  |
 | 2026-12-01 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502) | Remote in USA | Summer 2027 |
 
-## 🇺🇸 US on-site (542)
+## 🇺🇸 US on-site (549)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
+| 2026-12-24 🆕 | Guardant Health | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1) | Palo Alto, CA | Summer 2027 |
+| 2026-12-24 🆕 | Guardant Health | [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1) | Palo Alto, CA | Summer 2027 |
+| 2026-12-24 🆕 | Guardant Health | [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) | Palo Alto, CA | Summer 2027 |
 | 2026-12-24 🆕 | Consumers Credit Union | [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec) | Lake Forest, IL | Summer 2027 |
-| 2026-12-23 🆕 | QuEra Computing | [Applied AI Engineer Intern](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) | Boston, MA |  |
+| 2026-12-24 🆕 | Guardant Health | [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2) | Palo Alto, CA | Summer 2027 |
+| 2026-12-24 🆕 | Guardant Health | [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1) | Palo Alto, CA | Summer 2027 |
+| 2026-12-24 🆕 | Guardant Health | [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) | Palo Alto, CA | Summer 2027 |
+| 2026-12-24 🆕 | Summit Credit Union | [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6) | Cottage Grove, WI | Summer 2027 |
+| 2026-12-24 🆕 | Summit Credit Union | [Data Analyst Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) | Cottage Grove, WI | Summer 2027 |
 | 2026-12-23 🆕 | Neurocrine Biosciences | [R&D IT Analyst & Applied AI Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) | San Diego, CA | Summer 2027 |
 | 2026-12-23 🆕 | Neurocrine Biosciences | [Clinical Solutions Data Engineering Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597) | San Diego, CA | Summer 2027 |
 | 2026-12-23 🆕 | NetApp | [AI Intern](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) | San Jose, CA |  |
