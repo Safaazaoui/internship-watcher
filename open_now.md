@@ -2,7 +2,7 @@
 
 _Updated 2026-12-26 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
-## 🇨🇦 Canada (150)
+## 🇨🇦 Canada (149)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -12,7 +12,6 @@ _Updated 2026-12-26 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-25 🆕 | IBM | [Intern Applied AI Specialist - Cloud Full Stack Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) | Bedford, NS, Canada | Summer 2027 |
 | 2026-12-25 🆕 | Deloitte | [Technology and Transformation Intern - AI and Data, Data Modernization and Migration](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors) | Montreal, QC, Canada | Summer 2027 |
 | 2026-12-25 🆕 | Deloitte | [Tech & Transformation Intern - AI & Data-Data Modernization & Migration](https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors) | Montreal, QC, Canada | Summer 2027 |
-| 2026-12-25 🆕 | Ipsos | [Research Analyst Co-op - Channel Performance](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Toronto, ON, Canada |  |
 | 2026-12-25 🆕 | IBM | [Data Services Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465) | Toronto, ON, Canada | Spring 2027 |
 | 2026-12-25 🆕 | IBM | [Data Services Consultant Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | Toronto, ON, Canada | Summer 2027 |
 | 2026-12-25 🆕 | IBM | [Customer Experience Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047) | Toronto, ON, Canada | Summer 2027 |
@@ -185,10 +184,11 @@ _Updated 2026-12-26 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-02 | Twin Labs | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Remote in Finland; Remote in Poland; Remote in Portugal; Rem |  |
 | 2026-12-01 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502) | Remote in USA | Summer 2027 |
 
-## 🇺🇸 US on-site (649)
+## 🇺🇸 US on-site (650)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
+| 2026-12-26 🆕 | Atlas Oil | [AI Projects Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934) | Houston, TX |  |
 | 2026-12-25 🆕 | McLaren | [Data Engineering Industrial Placement Intern](https://mclaren.avature.net/careers/JobDetail/59976) | Woking, UK | Summer 2027 |
 | 2026-12-25 🆕 | Siemens | [AI Software Developer Intern - T&I](https://siemens.avature.net/en_US/externaljobs/JobDetail/531443) | Mason, OH | Summer 2027 |
 | 2026-12-25 🆕 | IBM | [Data Engineer Intern - Data Services](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824) | Baton Rouge, LA | Summer 2027 |
