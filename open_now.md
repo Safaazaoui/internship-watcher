@@ -1,4 +1,4 @@
-# Open internships posted in December 2026 (1125)
+# Open internships posted in December 2026 (1138)
 
 _Updated 2026-12-30 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
@@ -270,11 +270,24 @@ _Updated 2026-12-30 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-02 | Twin Labs | [Research Engineer Intern - Core Platform](https://jobs.ashbyhq.com/twin-so/84c83c66-3683-4afd-abd5-afb12ec232c4/application?embed=true) | Remote in Finland; Remote in Poland; Remote in Portugal; Rem |  |
 | 2026-12-01 | OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502) | Remote in USA | Summer 2027 |
 
-## 🇺🇸 US on-site (867)
+## 🇺🇸 US on-site (880)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
 | 2026-12-30 🆕 | ENGIE | [Utility Performance Engineer Intern](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) | Iowa City, IA | Winter 2027 |
+| 2026-12-30 🆕 | DC Water | [Engineering and Technical Services Planning Intern - Multiple Teams](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Summer Intern - LFDC Inventory Data](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Summer Intern - Innovation](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Summer Intern - Operations Asset Management](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405) | Washington, DC | Summer 2027 |
+| 2026-12-30 🆕 | DC Water | [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) | Washington, DC | Summer 2027 |
 | 2026-12-29 🆕 | Progress Rail | [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) | Southlake, TX |  |
 | 2026-12-29 🆕 | Progress Rail | [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) | La Grange, IL |  |
 | 2026-12-29 🆕 | Cologix | [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) | Columbus, OH | Summer 2027 |
