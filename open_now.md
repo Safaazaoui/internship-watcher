@@ -1,8 +1,8 @@
-# Open internships posted in December 2026 (1126)
+# Open internships posted in December 2026 (1125)
 
 _Updated 2026-12-30 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
-## 🇨🇦 Canada (224)
+## 🇨🇦 Canada (223)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -110,7 +110,6 @@ _Updated 2026-12-30 (UTC). Only roles posted this month are listed; the full his
 | 2026-12-23 | BDO Canada | [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | Toronto, ON, Canada; Calgary, AB, Canada; Oakville, ON, Cana | Summer 2027 |
 | 2026-12-23 | Thomson Reuters | [Research Engineer Intern](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059) | Toronto, ON, Canada | Spring 2027 |
 | 2026-12-23 | Chubb | [Summer Intern - Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) | Markham, ON, Canada | Summer 2027 |
-| 2026-12-23 | Government of Nova Scotia | [Agricultural Data Solutions Intern](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) | Bible Hill, NS, Canada | Winter 2027 |
 | 2026-12-23 | Connor, Clark & Lunn Financial Group | [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | Vancouver, BC, Canada | Summer 2027 |
 | 2026-12-22 | Royal Bank of Canada | [Data Analyst Co-op - AI Analytics, Automation](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Toronto, ON, Canada | Summer 2027 |
 | 2026-12-22 | Techo-Bloc | [Data Engineering Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168556881) | Saint-Hubert, Longueuil, QC, Canada | Winter 2027 |
