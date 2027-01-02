@@ -1,6 +1,6 @@
-# Open internships posted in January 2027 (9)
+# Open internships posted in January 2027 (10)
 
-_Updated 2027-01-01 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
+_Updated 2027-01-02 (UTC). Only roles posted this month are listed; the full history is in jobs_log.csv. US roles needing US citizenship, clearance or "no sponsorship" are filtered out. Each section is sorted newest first; 🆕 = posted in the last 3 days._
 
 ## 🇨🇦 Canada (0)
 
@@ -12,7 +12,7 @@ _Updated 2027-01-01 (UTC). Only roles posted this month are listed; the full his
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
 
-## 🇺🇸 US on-site (9)
+## 🇺🇸 US on-site (10)
 
 | Posted | Company | Role | Location | Term |
 |---|---|---|---|---|
@@ -25,3 +25,4 @@ _Updated 2027-01-01 (UTC). Only roles posted this month are listed; the full his
 | 2027-01-01 🆕 | Dollar Tree | [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) | Chesapeake, VA | Summer 2027 |
 | 2027-01-01 🆕 | Dollar Tree | [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) | Chesapeake, VA | Summer 2027 |
 | 2027-01-01 🆕 | The Church of Jesus Christ of Latter-day Saints | [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) | Riverton, UT; Lehi, UT | Summer 2027, Fall 2027 |
+| 2027-01-01 🆕 | Asbury Automotive Group | [Software Development Intern](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) | Sandy Springs, GA |  |
